@@ -12,6 +12,7 @@
     <div id="unity-container">
       <canvas id="unity-canvas" width=600 height=960 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
+        <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
           <div id="unity-progress-bar-full"></div>
         </div>
@@ -55,7 +56,7 @@
         updateBannerVisibility();
       }
 
-      var version = "0.0.38";
+      var version = "0.0.5";
       var versionQuery = "?v=" + version;
 
       var buildUrl = "Build";
@@ -86,25 +87,6 @@
         meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
         document.getElementsByTagName('head')[0].appendChild(meta);
       }
-
-      // 🔽 Добавляем сюда инициализацию Telegram WebApp и фиксы тачей
-      function initTelegramUI() {
-        if (!window.Telegram || !Telegram.WebApp) return;
-        const wa = Telegram.WebApp;
-        try {
-          wa.ready();
-          wa.expand();
-          if (wa.MainButton) wa.MainButton.hide();
-          if (wa.BackButton) wa.BackButton.hide();
-          if (wa.disableVerticalSwipes) wa.disableVerticalSwipes();
-        } catch(e) { console.log("Telegram init error:", e); }
-      }
-      initTelegramUI();
-
-      // 🔽 Блокируем скролл/зум, чтобы клики не пропадали
-      document.addEventListener('gesturestart', e => e.preventDefault());
-      document.addEventListener('touchmove',  e => e.preventDefault(), { passive:false });
-      document.addEventListener('wheel',      e => e.preventDefault(), { passive:false });
 
       loadingBar.style.display = "block";
 
