@@ -1,9 +1,9 @@
-const cacheName = "stVALVe-Aim-0.0.24";
+const cacheName = "stVALVe-Aim-0.0.51";
 const contentToCache = [
-    "Build/AimDevBuild.loader.js",
-    "Build/AimDevBuild.framework.js",
-    "Build/AimDevBuild.data",
-    "Build/AimDevBuild.wasm",
+    "Build/586a1595b97d1041e0aebf9dfa4b0a3b.loader.js",
+    "Build/3860e85ad607c8dab1a691e6f3a05a2f.framework.js",
+    "Build/b7804cc3f6c0ac25d78da9d2c2662abf.data",
+    "Build/36f8f8b002903c136705119a42bad6b2.wasm",
     "TemplateData/style.css"
 
 ];

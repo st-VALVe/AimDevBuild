@@ -56,21 +56,24 @@
         updateBannerVisibility();
       }
 
-      var version = "0.0.5";
-      var versionQuery = "?v=" + version;
-
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/AimDevBuild.loader.js" + versionQuery;
-
+      var loaderUrl = buildUrl + "/586a1595b97d1041e0aebf9dfa4b0a3b.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/AimDevBuild.data" + versionQuery,
-        frameworkUrl: buildUrl + "/AimDevBuild.framework.js" + versionQuery,
-        codeUrl: buildUrl + "/AimDevBuild.wasm" + versionQuery,
+        dataUrl: buildUrl + "/b7804cc3f6c0ac25d78da9d2c2662abf.data",
+        frameworkUrl: buildUrl + "/3860e85ad607c8dab1a691e6f3a05a2f.framework.js",
+        codeUrl: buildUrl + "/36f8f8b002903c136705119a42bad6b2.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "stVALVe",
         productName: "Aim",
-        productVersion: version
+        productVersion: "0.0.51",
+        showBanner: unityShowBanner,
+        // errorHandler: function(err, url, line) {
+        //    alert("error " + err + " occurred at line " + line);
+        //    // Return 'true' if you handled this error and don't want Unity
+        //    // to process it further, 'false' otherwise.
+        //    return true;
+        // },
       };
 
       // By default Unity keeps WebGL canvas render target size matched with
@@ -87,6 +90,7 @@
         meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
         document.getElementsByTagName('head')[0].appendChild(meta);
       }
+
 
       loadingBar.style.display = "block";
 
