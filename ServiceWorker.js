@@ -1,16 +1,16 @@
 const cacheName = "stVALVe-Aim-0.0.52";
 const contentToCache = [
-    "Build/0ac7cfe19309be2e6e2015b741b36ae7.loader.js",
-    "Build/120d5974a6e435ba02617a7e16ed8b7e.framework.js",
-    "Build/9d4a986b1a1d2d3e76c506fcfa127a87.data",
-    "Build/4148868a62ee78345d756bc88a0d08eb.wasm",
+    "Build/e4bcea4fc992641ff4b3f5ca79ccc923.loader.js",
+    "Build/b504ed90d6e462e94afe9b2d0a61fbc7.framework.js.unityweb",
+    "Build/47bdbf0efe13187d9cbecbb212f8043d.data.unityweb",
+    "Build/f3a4b9ef55fe4e67de0f4f786a0bf6a4.wasm.unityweb",
     "TemplateData/style.css"
 
 ];
 
 self.addEventListener('install', function (e) {
     console.log('[Service Worker] Install');
-    
+
     e.waitUntil((async function () {
       const cache = await caches.open(cacheName);
       console.log('[Service Worker] Caching all: app shell and content');

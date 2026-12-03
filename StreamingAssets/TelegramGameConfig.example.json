@@ -1,0 +1,13 @@
+{
+  "activeEnvironment": 1,
+  "development": {
+    "webGameBaseUrl": "https://example.invalid/aim-dev/?v=local",
+    "telegramMiniAppBaseUrl": "https://t.me/ExampleBot/example",
+    "inviteLinkMode": 0
+  },
+  "production": {
+    "webGameBaseUrl": "https://example.invalid/aim/?v=prod",
+    "telegramMiniAppBaseUrl": "https://t.me/ExampleBot/example",
+    "inviteLinkMode": 0
+  }
+}
